@@ -1,6 +1,7 @@
+import BasicLayout from "@/layouts/basic-layout";
 
 export default function Home() {
   return (
-    <div></div>
+    <BasicLayout>Test</BasicLayout>
   );
 }
