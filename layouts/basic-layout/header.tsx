@@ -89,7 +89,7 @@ export function Header() {
           <span className="flex size-9 items-center justify-center rounded-lg bg-brand-primary text-primary-foreground">
             <Scale className="size-5" />
           </span>
-          <span className="hidden text-base font-semibold tracking-tight text-brand-secondary sm:inline">
+          <span className="text-base font-semibold tracking-tight text-brand-secondary">
             vakil<span className="text-brand-primary">.</span>
           </span>
         </Link>
@@ -186,15 +186,6 @@ export function Header() {
           <Search className="lg:hidden" />
         </Button>
 
-        <Button
-          variant="ghost"
-          size="icon"
-          aria-label="Help"
-          className="hidden text-muted-foreground hover:text-foreground md:inline-flex"
-        >
-          <LifeBuoy />
-        </Button>
-
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
             <Button
@@ -203,8 +194,8 @@ export function Header() {
               aria-label="Notifications"
               className="relative text-muted-foreground hover:text-foreground"
             >
-              <Bell />
-              <span className="absolute top-2 right-2 flex size-4 items-center justify-center rounded-full bg-brand-primary text-[10px] font-semibold text-primary-foreground">
+              <Bell className="size-5" />
+              <span className="absolute top-1.5 right-1.5 flex size-4 items-center justify-center rounded-full bg-brand-primary text-[10px] font-semibold text-primary-foreground ring-2 ring-background">
                 3
               </span>
             </Button>
